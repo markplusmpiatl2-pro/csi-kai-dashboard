@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#292568" />
+    <meta name="description" content="Akses dashboard CSI KAI Services yang asli melalui GitHub Pages." />
+    <title>KAI Services CSI Dashboard</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f6f7fb;
+        --surface: #fff;
+        --text: #24213f;
+        --muted: #73758b;
+        --border: #e7e7f0;
+        --navy: #292568;
+        --accent: #f36b21;
+        --focus: #ffd092;
+        font-family: Inter, "Segoe UI", Arial, sans-serif;
+        color: var(--text);
+        background: var(--bg);
+      }
+
+      * { box-sizing: border-box; }
+      body { margin: 0; }
+      .header {
+        min-height: 86px;
+        padding: 18px 28px;
+        background: var(--navy);
+        color: var(--surface);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .heading { display: flex; align-items: center; gap: 13px; }
+      .brand-mark { width: 4px; height: 35px; background: var(--accent); border-radius: 2px; flex-shrink: 0; }
+      h1 { margin: 0; font-size: 18px; font-weight: 650; line-height: 1.5; }
+      h1 span { font-weight: 400; }
+      .heading p { font-size: 11px; margin: 3px 0 0; opacity: .75; }
+      .source-link {
+        color: var(--navy);
+        background: var(--surface);
+        padding: 10px 14px;
+        border-radius: 6px;
+        font-size: 12px;
+        font-weight: 600;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .source-link span { margin-left: 10px; }
+      a:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+      .source-link:hover { text-decoration: underline; }
+      main { background: var(--surface); }
+      iframe {
+        display: block;
+        width: 100%;
+        height: calc(100vh - 157px);
+        height: calc(100dvh - 157px);
+        min-height: 600px;
+        border: 0;
+      }
+      footer { padding: 15px 28px; border-top: 1px solid var(--border); font-size: 11px; line-height: 1.7; color: var(--muted); }
+      footer p { margin: 0; }
+      footer a { color: var(--navy); }
+      @media (max-width: 600px) {
+        .header { padding: 16px; flex-wrap: wrap; gap: 14px; }
+        h1 { font-size: 16px; }
+        .source-link { font-size: 11px; padding: 9px 12px; }
+        footer { padding: 14px 16px; font-size: 10px; }
+        iframe { height: calc(100dvh - 215px); }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="header">
+      <div class="heading">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <h1>KAI Services <span>CSI Dashboard</span></h1>
+          <p>Customer Satisfaction Index</p>
+        </div>
+      </div>
+      <a class="source-link" href="https://lookerstudio.google.com/reporting/20227b1a-5144-44aa-aa21-0e67fa407879/page/2p9EG" target="_blank" rel="noopener noreferrer">Buka di Looker Studio <span aria-hidden="true">↗</span></a>
+    </header>
+    <main>
+      <iframe
+        src="https://lookerstudio.google.com/embed/reporting/20227b1a-5144-44aa-aa21-0e67fa407879/page/2p9EG"
+        title="Dashboard CSI KAI Services — laporan interaktif asli dari Looker Studio"
+        allowfullscreen
+        referrerpolicy="strict-origin-when-cross-origin"
+      ></iframe>
+    </main>
+    <footer>
+      <p>Dashboard asli dari Looker Studio, tanpa perubahan data atau perhitungan.</p>
+      <p>Jika dashboard tidak tampil, <a href="https://lookerstudio.google.com/reporting/20227b1a-5144-44aa-aa21-0e67fa407879/page/2p9EG" target="_blank" rel="noopener noreferrer">buka laporan langsung ↗</a>.</p>
+    </footer>
+  </body>
+</html>
